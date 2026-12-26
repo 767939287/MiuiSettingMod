@@ -101,6 +101,12 @@ private fun featureSections(specs: List<OptionSpec>): List<HookSection> = listOf
         ),
     ),
     HookSection(
+        titleRes = R.string.feature_section_audio,
+        specs = listOf(
+            specByKey(specs, "per_app_route_volume"),
+        ),
+    ),
+    HookSection(
         titleRes = R.string.feature_section_privacy,
         specs = listOf(
             specByKey(specs, "xsof_block_enabled"),
@@ -292,6 +298,15 @@ internal fun featureSpecs(): List<OptionSpec> = listOf(
         summaryRes = R.string.guard_ai_detection_disable_summary,
         defaultBoolean = false,
         targetPackages = listOf("com.miui.guardprovider"),
+        showStatus = true,
+    ),
+    OptionSpec(
+        key = "per_app_route_volume",
+        type = OptionType.SWITCH,
+        titleRes = R.string.per_app_route_volume,
+        summaryRes = R.string.per_app_route_volume_summary,
+        defaultBoolean = false,
+        targetPackages = listOf("system"),
         showStatus = true,
     ),
     OptionSpec(

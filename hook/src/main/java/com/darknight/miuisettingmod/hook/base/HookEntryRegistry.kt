@@ -7,6 +7,7 @@ import com.darknight.miuisettingmod.hook.personalassistant.PersonalAssistantLoad
 import com.darknight.miuisettingmod.hook.securitycenter.SecurityCenterLoad
 import com.darknight.miuisettingmod.hook.settings.SettingsLoad
 import com.darknight.miuisettingmod.hook.systemhelper.SystemHelperLoad
+import com.darknight.miuisettingmod.hook.systemserver.PerAppVolumeLoad
 import com.darknight.miuisettingmod.hook.systemserver.SystemServerThemeLoad
 import com.darknight.miuisettingmod.hook.systemui.SystemUiLoad
 import com.darknight.miuisettingmod.hook.thememanager.ThemeManagerLoad
@@ -29,6 +30,7 @@ object HookEntryRegistry {
         GuardProviderLoad(),
         SystemHelperLoad(),
         SystemServerThemeLoad(),
+        PerAppVolumeLoad(),
     )
 
     fun loadsFor(packageName: String): List<BaseLoad> =

@@ -277,6 +277,10 @@
     <string name="feature_section_battery">省电与电池</string>
     <string name="power_rank_screen_usage_time_enabled">耗电排行显示亮屏时长</string>
     <string name="power_rank_screen_usage_time_enabled_summary">「屏幕」一行原本只有耗电量和占比，开启后补上亮屏时长（取系统电量统计，原生显示格式）；需重启安全中心</string>
+    <!-- Features: per-app route volume -->
+    <string name="feature_section_audio">音量</string>
+    <string name="per_app_route_volume">外放和蓝牙耳机分别记忆应用音量</string>
+    <string name="per_app_route_volume_summary">在系统「多应用音量」中，为每个应用分别保存外放和蓝牙耳机音量，切换输出时自动恢复；只支持外放和蓝牙耳机，系统媒体总音量仍按原逻辑切换；需重启系统</string>
     <!-- Features: privacy -->
     <string name="feature_section_privacy">隐私保护</string>
     <string name="xsof_block_enabled">阻断小米反诈监控（XSOF）</string>
