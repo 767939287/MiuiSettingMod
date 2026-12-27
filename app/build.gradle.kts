@@ -35,8 +35,8 @@ android {
         applicationId = "com.darknight.miuisettingmod"
         minSdk = 35
         targetSdk = 37
-        versionCode = 16
-        versionName = "1.3.1"
+        versionCode = 17
+        versionName = "1.3.2"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -122,6 +122,7 @@ dependencies {
     implementation(libs.material.icons)
     implementation(libs.commonmark)
 }
+
 
 
 
