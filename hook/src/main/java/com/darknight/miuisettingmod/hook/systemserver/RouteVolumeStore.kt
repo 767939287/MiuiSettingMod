@@ -26,9 +26,10 @@ internal class RouteVolumeStore(
 
     @Synchronized
     fun putAll(changes: Map<String, Float>) {
+        // Keep memory current even if persistence fails, so an old profile cannot roll back a manual set.
+        values.putAll(changes)
         val props = Properties()
         values.forEach { (name, value) -> props.setProperty(name, value.toString()) }
-        changes.forEach { (name, value) -> props.setProperty(name, value.toString()) }
         val atomic = AtomicFile(file)
         var output = atomic.startWrite()
         try {
@@ -38,6 +39,5 @@ internal class RouteVolumeStore(
             atomic.failWrite(output)
             throw error
         }
-        values.putAll(changes)
     }
 }
